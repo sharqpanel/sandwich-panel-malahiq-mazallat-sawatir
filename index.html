@@ -219,9 +219,9 @@
   <script>
     function resolveFileSrc(file) {
       if (!file) return "";
-      return `./public/images/projects/${file}`;
+      return `./${file}`;
     }
-return `./${file}`;
+
     function imgFallback(img, file) {
       if (!file) return;
       const step = Number(img.dataset.step || 0);
