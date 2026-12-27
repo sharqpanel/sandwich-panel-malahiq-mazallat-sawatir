@@ -219,7 +219,7 @@
   <script>
     function resolveFileSrc(file) {
       if (!file) return "";
-      return `./${file}`;
+      return `https://raw.githubusercontent.com/sharqpanel/sandwich-panel-malahiq-mazallat-sawatir/main/${encodeURIComponent(file)}`;
     }
 
     function imgFallback(img, file) {
@@ -296,7 +296,7 @@
     const SEEDS = {
       rooms: [
         ["RM-01", "غرفة بسقف ساندوتش بانل أبيض وجدران من الألواح", "001.jpg", "الدمام", "3 × 5 م", "15 م²", "5 سم", "غرفة بسقف ساندوتش بانل أبيض وجدران من الألواح المعزولة.", ["006.jpg"]],
-        ["RM-02", "غرفة على السطح بجدران ساندوتش بانل وأبواب ونوافذ", "", "الخبر", "4 × 8 م", "32 م²", "5 سم", "نموذج غرفة على السطح بجدران ساندوتش بانل وأبواب ونوافذ متعددة."],
+        ["RM-02", "غرفة على السطح بجدران ساندوتش بانل وأبواب ونوافذ", "002.jpg", "الخبر", "4 × 8 م", "32 م²", "5 سم", "نموذج غرفة على السطح بجدران ساندوتش بانل وأبواب ونوافذ متعددة."],
         ["RM-03", "غرفة بجدران ساندوتش بانل أبيض وباب ونافذة ألمنيوم", "003.jpg", "الظهران", "4 × 5 م", "20 م²", "5 سم", "غرفة بجدران ساندوتش بانل أبيض وباب ونافذة ألمنيوم بتشطيب نظيف."],
         ["RM-04", "غرفة على السطح بجدران ساندوتش بانل وباب ألمنيوم", "004.jpg", "الدمام", "3.5 × 5 م", "17.5 م²", "5 سم", "غرفة على السطح بجدران ساندوتش بانل وباب ألمنيوم مقاوم للحرارة."],
         ["RM-05", "هيكل حديدي مغطى بألواح ساندوتش بانل", "008.jpg", "الجبيل", "4 × 6 م", "24 م²", "7.5 سم", "هيكل حديدي مجلفن أثناء التغطية بألواح ساندوتش بانل معزولة."],
@@ -497,7 +497,7 @@
             <div class="absolute inset-0 arch-grid opacity-70"></div>
             <div class="absolute inset-4 border border-gold-500/20 pointer-events-none"></div>
             <span class="relative z-10 px-2.5 py-0.5 rounded-full bg-gold-500/10 border border-gold-500/30 text-[11px] font-bold text-gold-300 mb-2">${esc(code)}</span>
-            <p class="relative z-10 text-xs text-white/75">ملف الصورة غير موجود في المسار: public/images/projects/${esc(file)}</p>
+            <p class="relative z-10 text-xs text-white/75">تعذر تحميل الصورة حالياً: ${esc(file)}</p>
           </div>
         </div>`;
     }
